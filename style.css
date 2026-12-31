@@ -1,0 +1,122 @@
+/* Mimi's Anime Watchlist — Warm Parchment, Dusty Rose & Muted Plum */
+
+body {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px;
+    background: linear-gradient(
+        145deg,
+        #f7efe2,
+        #efe2ce,
+        #f7efe2
+    );
+    color: #3d2a35;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+    border: 1px solid #d5bcc0;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px #563b4c22;
+}
+
+/* Main title & subtitle quote */
+h1 {
+    color: #563b4c;
+    text-align: center;
+    font-size: 35px;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+
+h1 + p,
+h1 + h3 {
+    color: #7d5b68;
+    text-align: center;
+    font-size: 16px;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+/* Genre headings */
+h2 {
+    color: #a65d6a;
+    border-bottom: 1px solid #d5bcc0;
+    padding-bottom: 8px;
+    margin-top: 32px;
+}
+
+/* Horizontal divider */
+hr {
+    border: none;
+    border-top: 1px solid #d5bcc0;
+    margin: 32px 0;
+}
+
+/* Side-by-side anime shelf per genre */
+.shelf {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    background-color: #fbf6ee;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #d5bcc0;
+}
+
+/* Single cover + title plate */
+figure {
+    margin: 0;
+    width: 160px;
+    text-align: center;
+}
+
+img {
+    width: 160px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    box-shadow: 0 4px 12px #563b4c24;
+}
+
+figcaption {
+    display: block;
+    margin-top: 8px;
+    color: #3d2a35;
+    font-size: 14px;
+    line-height: 1.4;
+    transition: 0.3s;
+}
+
+figure:hover figcaption {
+    color: #b56b78;
+}
+
+/* Closing creator note under the final <hr> */
+h3 {
+    color: #563b4c;
+    font-size: 22px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* Phone screens */
+@media (max-width: 600px) {
+    body {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    figure,
+    img {
+        width: 130px;
+    }
+
+    img {
+        height: 190px;
+    }
+}
